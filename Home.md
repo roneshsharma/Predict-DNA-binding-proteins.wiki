@@ -7,15 +7,15 @@ DNA-binding proteins perform important roles in cellular processes and are invol
 ### **DATASETS**
 
 Train data
--	[Train set]()
+-	[Train set](https://github.com/roneshsharma/Predict-DNA-binding-proteins/blob/master/Train_seq.fasta)
 
 Independent data
 
--	[Independent set]()
+-	[Independent set](https://github.com/roneshsharma/Predict-DNA-binding-proteins/blob/master/Independent_seq.fasta)
 
  New test data
 
--	[ New test set]()
+-	[ New test set](https://github.com/roneshsharma/Predict-DNA-binding-proteins/blob/master/Indep_new_seq.txt)
 
 
 Source code
