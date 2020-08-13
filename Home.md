@@ -7,15 +7,15 @@ DNA-binding proteins perform important roles in cellular processes and are invol
 ### **DATASETS**
 
 Train data
--	[Train set](https://github.com/roneshsharma/Predict-DNA-binding-proteins/blob/master/Train_seq.fasta) The sequences are provided in fasta format. First 872 protein sequences are DSBs and remaining (183 protein sequences) are SSBs.
+-	[Train set](https://github.com/roneshsharma/Predict-DNA-binding-proteins/blob/master/Train_seq.fasta) The sequences are provided in fasta format. First 872 protein sequences are DSBs and the remaining (183 protein sequences) are SSBs.
 
 Independent data
 
--	[Independent set](https://github.com/roneshsharma/Predict-DNA-binding-proteins/blob/master/Independent_seq.fasta) The sequences are provided in fasta format. First 125 protein sequences are DSBs and remaining (41 protein sequences) are SSBs.
+-	[Independent set](https://github.com/roneshsharma/Predict-DNA-binding-proteins/blob/master/Independent_seq.fasta) The sequences are provided in fasta format. First 125 protein sequences are DSBs and the remaining (41 protein sequences) are SSBs.
 
  New test data
 
--	[ New test set](https://github.com/roneshsharma/Predict-DNA-binding-proteins/blob/master/Indep_new_seq.txt) The sequences are provided in fasta format. First 64 protein sequences are SSBs and remaining (53 protein sequences) are DSBs.
+-	[ New test set](https://github.com/roneshsharma/Predict-DNA-binding-proteins/blob/master/Indep_new_seq.txt) The sequences are provided in fasta format. First 64 protein sequences are SSBs and the remaining (53 protein sequences) are DSBs.
 
 
 Source code
