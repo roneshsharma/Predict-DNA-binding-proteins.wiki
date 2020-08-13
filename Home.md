@@ -23,7 +23,7 @@ Source code
 -	[Source code]()
 
 ### **CITATION**
-Sharma, R., Kumar, S., Raicar, G., Thirumananseri, K. and Sharma, A., Single-stranded and double-stranded DNA-binding protein prediction using HMM profiles, 2020.
+Sharma, R., Kumar, S., Thirumananseri, K. and Sharma, A., Single-stranded and double-stranded DNA-binding protein prediction using HMM profiles, 2020.
 
 
 
